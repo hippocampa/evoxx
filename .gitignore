@@ -1,0 +1,101 @@
+# .gitignore
+
+# Build directories
+build/
+builddir/
+build-*/
+*.build
+.cache/
+
+# Compiled objects and libraries
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.lib
+*.a
+*.exe
+
+# Meson build artifacts
+meson-private/
+meson-logs/
+meson-dist/
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Debug and temporary files
+*.dSYM/
+*.pdb
+*.gcda
+*.gcno
+*.gcov
+
+# Log files
+*.log
+
+# Coverage reports
+coverage/
+coverage.info
+*.gcov
+
+# Clang-format backup files
+*.orig
+
+# Vim temporary files
+*.un~
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+
+# Emacs temporary files
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Valgrind files
+*.memcheck
+
+# GDB history
+.gdb_history
+
+# Clangd cache
+.clangd/
+compile_commands.json
+
+# Tags files
+tags
+TAGS
+ctags
+CTAGS
